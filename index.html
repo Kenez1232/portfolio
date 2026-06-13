@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моё Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- НАВИГАЦИЯ -->
+  <nav class="navbar">
+    <div class="logo">Кто зашел сюда тот хуесос<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Ебать</a></li>
+      <li><a href="#about">хуесос</a></li>
+      <li><a href="#projects">Долбаеб</a></li>
+      <li><a href="#contact">стриптиз</a></li>
+    </ul>
+    <div class="burger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- ГЛАВНАЯ -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="greeting">Привет, я</p>
+      <h1 class="name">Долбаеб</h1>
+      <h2 class="role">Веб-разработчик <span class="cursor">|</span></h2>
+      <p class="desc">Создаю уебищные и быстрые сайты. Ебусь каждый день и люблю то, что делаю.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">Мои проекты</a>
+        <a href="#contact" class="btn btn-outline">Связаться</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-card">
+        <span>HTML</span><div class="bar"><div style="width:90%"></div></div>
+      </div>
+      <div class="floating-card">
+        <span>CSS</span><div class="bar"><div style="width:80%"></div></div>
+      </div>
+      <div class="floating-card">
+        <span>JavaScript</span><div class="bar"><div style="width:60%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О СЕБЕ -->
+  <section id="about" class="about">
+    <h2 class="section-title">О <span>себе</span></h2>
+    <div class="about-grid">
+      <div class="about-avatar">👨‍💻</div>
+      <div class="about-text">
+        <p>Меня зовут <strong>Алдияр</strong>. Я из Алматы, увлекаюсь веб-разработкой и трахаюсь каждый день с нуля.</p>
+        <p>Начал учиться трахаться совсем недавно, но уже умею трахать девушек и не останавливаюсь на этом.</p>
+        <div class="about-stats">
+          <div class="stat"><span>5+</span><p>Проектов</p></div>
+          <div class="stat"><span>3</span><p>Месяца опыта</p></div>
+          <div class="stat"><span>∞</span><p>Мотивации</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОЕКТЫ -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">Мои <span>проекты</span></h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-icon">🌐</div>
+        <h3>Сайт-визитка</h3>
+        <p>Личная страница с анимациями и адаптивным дизайном</p>
+        <div class="tags"><span>HTML</span><span>CSS</span></div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon">📝</div>
+        <h3>TO-DO Список</h3>
+        <p>Приложение для задач с сохранением в браузере</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon">🎮</div>
+        <h3>Мини-игра</h3>
+        <p>Простая игра написанная на чистом JavaScript</p>
+        <div class="tags"><span>JavaScript</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТ -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Связаться <span>со мной</span></h2>
+    <div class="contact-box">
+      <div class="contact-links">
+        <a href="https://t.me/username" class="contact-btn">✈️ Telegram</a>
+        <a href="mailto:email@gmail.com" class="contact-btn">📧 Email</a>
+        <a href="https://github.com/username" class="contact-btn">💻 GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>До встречи идите нахуй</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
